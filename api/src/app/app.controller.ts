@@ -1,0 +1,13 @@
+import { Controller, Get } from '@nestjs/common';
+
+@Controller()
+export class AppController {
+  @Get()
+  health() {
+    return {
+      status: 'ok',
+      service: 'intelligent-task-manager-api',
+      timestamp: new Date().toISOString(),
+    };
+  }
+}
